@@ -1,0 +1,15 @@
+{
+  "id": "/", "name": "AUXIN", "short_name": "AUXIN", "lang": "en-ZA", "dir": "ltr",
+  "description": "Subjects, careers, degrees, bursaries and university life in South Africa, checked and free.",
+  "start_url": "/", "scope": "/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#ffffff", "categories": ["education"],
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icon-512-full.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "APS calculator", "url": "/tools/aps-calculator/" },
+    { "name": "Funding finder", "url": "/tools/funding-finder/" },
+    { "name": "Ask AUXIN", "url": "/auxin/" }
+  ]
+}
